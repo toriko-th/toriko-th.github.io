@@ -4,7 +4,7 @@ const animeList = [
         "title": "หมอนวด ปากหวาน",
         "img": "https://series-love.com/api/img/a9f223c22f6c4c02c69a.png",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Sweet-Talking-Masseur.html",
+        "link": "https://toriko-th.github.io/Sweet-Mouthed-Masseur.html",
         "updated": "2026-12-14T18:16:37.751Z"
     },
 
