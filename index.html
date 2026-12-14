@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <link rel="canonical" href="https://toriko-th.github.io/" />
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Toriko โทริโกะ นักล่าอาหาร ตอนที่ 1-144 (จบ) พากย์ไทย</title>
-  <link rel="icon" href="https://img2.pic.in.th/pic/039b1c3dd878efaf74.png" type="image/png" />
+  <title>Series Love - ซีรี่ย์จีน ละครสั้นจีน ซีรี่ย์แนวตั้ง พากย์ไทย ซับไทย อัพเดทใหม่ทุกวัน</title>
+  <link rel="icon" href="https://series-love.com/img/20260725_092527.png" type="image/png" />
+  <link rel="canonical" href="https://toriko-th.github.io/" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet" />
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
     body {
       margin: 0;
       font-family: 'Kanit', sans-serif;
       background: #141414;
       color: #fff;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
     }
     header {
       background-color: #ff3d00;
@@ -21,12 +25,12 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
+      position: relative;
     }
     .logo {
       font-size: 1.8rem;
       font-weight: bold;
       color: white;
-      text-decoration: none;
     }
     nav {
       display: flex;
@@ -34,15 +38,8 @@
     }
     nav a {
       padding: 6px 12px;
-      background-color: transparent;
-      color: white;
-      text-decoration: none;
       font-weight: bold;
-      font-size: 1rem;
-      transition: color 0.3s;
-    }
-    nav a:hover {
-      color: #ffccbc;
+      color: white;
     }
     .menu-toggle {
       display: none;
@@ -56,108 +53,131 @@
       margin: 4px 0;
       border-radius: 2px;
     }
-    
-@media(max-width: 600px) {
-  nav {
-    display: none;
-    flex-direction: column;
-    background-color: #ff3d00;
-    position: absolute;
-    top: 60px;
-    right: 10px;
-    width: 200px;
-    z-index: 100;
-    border-radius: 8px;
-    padding: 10px;
-    align-items: flex-start;
-  }
-  nav.active {
-    display: flex;
-  }
-  nav a {
-    padding: 10px;
-    text-align: left;
-  }
-  .menu-toggle {
-    display: flex;
-  }
-}
-nav.active {
+
+    @media(max-width: 600px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        background-color: #ff3d00;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        width: 100%;
+        padding: 10px 20px;
+      }
+      nav.active {
         display: flex;
+      }
+      nav a {
+        display: block;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
       }
       .menu-toggle {
         display: flex;
       }
     }
 
-    .container {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 20px 15px;
+    main {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 15px;
     }
-
-    .anime-img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 16px;
-      display: block;
+    h1 {
+      text-align: center;
+      color: #ffa07a;
+      margin-bottom: 20px;
+    }
+    .search-container {
+      max-width: 400px;
       margin: 0 auto 20px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-      transition: transform 0.3s ease;
     }
-    .anime-img:hover {
-      transform: scale(1.03);
-    }
-
-    .anime-title {
-      font-size: 2rem;
-      text-align: center;
-      color: #ff7043;
-      margin-bottom: 10px;
-    }
-
-    .anime-desc {
-      max-width: 800px;
-      margin: 0 auto 40px;
-      text-align: center;
-      line-height: 1.6;
-      color: #ddd;
-      font-size: 1rem;
-    }
-
-    h2 {
-      color: #ffa07a;
-      text-align: center;
-      margin: 40px 0 20px;
-    }
-
-    .episode-list {
-      list-style: none;
-      padding: 0;
-      max-width: 600px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-      gap: 10px;
-    }
-
-    .episode-list li a {
-      display: block;
-      background-color: #222;
-      color: #ffa07a;
+    input[type="search"] {
+      width: 100%;
       padding: 10px 15px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+    }
+    .anime-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media(min-width: 768px) {
+      .anime-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .anime-card {
+      background-color: #1f1f1f;
       border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .anime-card:hover {
+      transform: scale(1.05);
+    }
+    .anime-card img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      display: block;
+    }
+    .anime-info {
+      padding: 10px;
+    }
+    .anime-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 5px;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+    .anime-ep {
+      color: #ffa07a;
+      font-size: 0.9rem;
+    }
+    .pagination {
       text-align: center;
+      margin: 30px 0;
+    }
+    .pagination button {
+      background-color: #ff3d00;
+      color: white;
+      border: none;
+      padding: 6px 10px;
+      margin: 0 2px;
+      border-radius: 5px;
       font-weight: bold;
-      text-decoration: none;
-      transition: background 0.2s, transform 0.2s;
+      font-size: 0.85rem;
+      cursor: pointer;
+      min-width: 32px;
     }
-
-    .episode-list li a:hover {
-      background-color: #333;
-      transform: translateY(-2px);
+    .pagination button:disabled {
+      background-color: #888;
+      cursor: default;
     }
-
+    .pagination button.active {
+      background-color: #ffa07a;
+    }
+    .pagination span {
+      color: #ccc;
+      font-size: 1rem;
+      padding: 0 6px;
+      user-select: none;
+    }
+    .no-results {
+      text-align: center;
+      color: #f66;
+      font-weight: bold;
+      margin-top: 40px;
+    }
     footer {
       text-align: center;
       padding: 20px;
@@ -166,246 +186,159 @@ nav.active {
       font-size: 0.9rem;
     }
   </style>
+
+
 </head>
 <body>
-
 <header>
-  <a href="https://anime-bk.github.io" class="logo">ANIME BK</a>
-
-  <div class="menu-toggle" id="menuToggle" aria-label="Toggle menu" role="button" tabindex="0">
+  <a class="logo" href="/">Series Love</a>
+  <div class="menu-toggle" id="menuToggle" role="button" tabindex="0" aria-label="Toggle menu">
     <span></span><span></span><span></span>
   </div>
-  <nav id="navMenu" role="navigation">
-    <a href="https://anime-bk.com/">หน้าแรก</a>
-      <a href="https://anime-bk.github.io/thai">อนิเมะพากย์ไทย</a>
-      <a href="https://anime-bk.github.io/sub">อนิเมะซับไทย</a>
-      <a href="https://anime-bk.github.io/chinese">อนิเมะจีน</a>
-      <a href="https://anime-bk.github.io/themovie">เดอะมูฟวี่</a>
-      <a href="https://anime-bk.github.io/contact">ติดต่อแจ้งปัญหา</a>
+  <nav id="navMenu">
+    <a href="/">หน้าแรก</a>
+<a href="contact.html">ติดต่อ</a>
   </nav>
 </header>
 
-<div class="container">
-  <h1 class="anime-title">Toriko โทริโกะ นักล่าอาหาร ตอนที่ 1-144 (จบ) พากย์ไทย</h1>
-  <img alt="Toriko โทริโกะ นักล่าอาหาร" class="anime-img" src="https://img5.pic.in.th/file/secure-sv1/GoOnlineTools-image-downloader-2.jpeg"/>
-  <p class="anime-desc">
-    
-เรื่องราวของโลกสีฟ้า มีอาหารมากมาย ทั้งบนฟ้าและในน้ำ วัตถุดิบประหลาดและความมหัศจรรย์ของอาหารจนเป็นจุดเริ่มต้นของสงครามเมือ 600 ปีก่อน แต่แล้วสงครามอันยาวนานได้จบลงด้วยชุดอาหารมายาของนักล่าอาหารอาคาเชีย ของหวานมายา ที่ทำให้สงครามจบลง และเข้าสู่ยุครุ่งเรื่องของอาหาร และการค้นพบ แมงกระพรุนมายา ที่สามารถสร้างเซลล์ใหม่ได้
-
-ไม่มีวันตายและสัตว์ที่กินมันเข้าไปสามารถวิวัฒนการได้ จนไปสู่การปลูกถ่ายเซลล์ของอาคาเซีย
-
-ยุคปัจจุบันนักล่าอาหาร 4 จตุรเทพผู้มีพลัง จากเซลล์กรุเมท ได้ต่อกรกับ สมาคมนักล่าอาหาร ที่กำลังทยานไปสู้โลกใหม่ ได้แย่งชิงตัวเซฟและวัตถุดิบในการทำอาหารให้ตนเองแข็งแกร่งขึ้น จนทำให้ ราชาจอมตะกละ ส่งนักล่าเข้ามาในเขตเมือง ทำให้เข้าสู้ยุคตกต่ำ อาหารขาดแคลน โดยสมาคมปกป้องอาหาร IGO
-  </p>
-
-  <h2>รายการตอน Toriko</h2>
-  <ul class="episode-list">
-    
-    <li><a href="toriko-ep144.html">ตอนที่ 144</a></li>
-<li><a href="toriko-ep143.html">ตอนที่ 143</a></li>
-<li><a href="toriko-ep142.html">ตอนที่ 142</a></li>
-<li><a href="toriko-ep141.html">ตอนที่ 141</a></li>
-<li><a href="toriko-ep140.html">ตอนที่ 140</a></li>
-<li><a href="toriko-ep139.html">ตอนที่ 139</a></li>
-<li><a href="toriko-ep138.html">ตอนที่ 138</a></li>
-<li><a href="toriko-ep137.html">ตอนที่ 137</a></li>
-<li><a href="toriko-ep136.html">ตอนที่ 136</a></li>
-<li><a href="toriko-ep135.html">ตอนที่ 135</a></li>
-<li><a href="toriko-ep134.html">ตอนที่ 134</a></li>
-<li><a href="toriko-ep133.html">ตอนที่ 133</a></li>
-<li><a href="toriko-ep132.html">ตอนที่ 132</a></li>
-<li><a href="toriko-ep131.html">ตอนที่ 131</a></li>
-<li><a href="toriko-ep130.html">ตอนที่ 130</a></li>
-<li><a href="toriko-ep129.html">ตอนที่ 129</a></li>
-<li><a href="toriko-ep128.html">ตอนที่ 128</a></li>
-<li><a href="toriko-ep127.html">ตอนที่ 127</a></li>
-<li><a href="toriko-ep126.html">ตอนที่ 126</a></li>
-<li><a href="toriko-ep125.html">ตอนที่ 125</a></li>
-<li><a href="toriko-ep124.html">ตอนที่ 124</a></li>
-<li><a href="toriko-ep123.html">ตอนที่ 123</a></li>
-<li><a href="toriko-ep122.html">ตอนที่ 122</a></li>
-<li><a href="toriko-ep121.html">ตอนที่ 121</a></li>
-<li><a href="toriko-ep120.html">ตอนที่ 120</a></li>
-<li><a href="toriko-ep119.html">ตอนที่ 119</a></li>
-<li><a href="toriko-ep118.html">ตอนที่ 118</a></li>
-<li><a href="toriko-ep117.html">ตอนที่ 117</a></li>
-<li><a href="toriko-ep116.html">ตอนที่ 116</a></li>
-<li><a href="toriko-ep115.html">ตอนที่ 115</a></li>
-<li><a href="toriko-ep114.html">ตอนที่ 114</a></li>
-<li><a href="toriko-ep113.html">ตอนที่ 113</a></li>
-<li><a href="toriko-ep112.html">ตอนที่ 112</a></li>
-<li><a href="toriko-ep111.html">ตอนที่ 111</a></li>
-<li><a href="toriko-ep110.html">ตอนที่ 110</a></li>
-<li><a href="toriko-ep109.html">ตอนที่ 109</a></li>
-<li><a href="toriko-ep108.html">ตอนที่ 108</a></li>
-<li><a href="toriko-ep107.html">ตอนที่ 107</a></li>
-<li><a href="toriko-ep106.html">ตอนที่ 106</a></li>
-<li><a href="toriko-ep105.html">ตอนที่ 105</a></li>
-<li><a href="toriko-ep104.html">ตอนที่ 104</a></li>
-<li><a href="toriko-ep103.html">ตอนที่ 103</a></li>
-<li><a href="toriko-ep102.html">ตอนที่ 102</a></li>
-<li><a href="toriko-ep101.html">ตอนที่ 101</a></li>
-<li><a href="toriko-ep100.html">ตอนที่ 100</a></li>
-<li><a href="toriko-ep99.html">ตอนที่ 99</a></li>
-<li><a href="toriko-ep98.html">ตอนที่ 98</a></li>
-<li><a href="toriko-ep97.html">ตอนที่ 97</a></li>
-<li><a href="toriko-ep96.html">ตอนที่ 96</a></li>
-<li><a href="toriko-ep95.html">ตอนที่ 95</a></li>
-<li><a href="toriko-ep94.html">ตอนที่ 94</a></li>
-<li><a href="toriko-ep93.html">ตอนที่ 93</a></li>
-<li><a href="toriko-ep92.html">ตอนที่ 92</a></li>
-<li><a href="toriko-ep91.html">ตอนที่ 91</a></li>
-<li><a href="toriko-ep90.html">ตอนที่ 90</a></li>
-<li><a href="toriko-ep89.html">ตอนที่ 89</a></li>
-<li><a href="toriko-ep88.html">ตอนที่ 88</a></li>
-<li><a href="toriko-ep87.html">ตอนที่ 87</a></li>
-<li><a href="toriko-ep86.html">ตอนที่ 86</a></li>
-<li><a href="toriko-ep85.html">ตอนที่ 85</a></li>
-<li><a href="toriko-ep84.html">ตอนที่ 84</a></li>
-<li><a href="toriko-ep83.html">ตอนที่ 83</a></li>
-<li><a href="toriko-ep82.html">ตอนที่ 82</a></li>
-<li><a href="toriko-ep81.html">ตอนที่ 81</a></li>
-<li><a href="toriko-ep80.html">ตอนที่ 80</a></li>
-<li><a href="toriko-ep79.html">ตอนที่ 79</a></li>
-<li><a href="toriko-ep78.html">ตอนที่ 78</a></li>
-<li><a href="toriko-ep77.html">ตอนที่ 77</a></li>
-<li><a href="toriko-ep76.html">ตอนที่ 76</a></li>
-<li><a href="toriko-ep75.html">ตอนที่ 75</a></li>
-<li><a href="toriko-ep74.html">ตอนที่ 74</a></li>
-<li><a href="toriko-ep73.html">ตอนที่ 73</a></li>
-<li><a href="toriko-ep72.html">ตอนที่ 72</a></li>
-<li><a href="toriko-ep71.html">ตอนที่ 71</a></li>
-<li><a href="toriko-ep70.html">ตอนที่ 70</a></li>
-<li><a href="toriko-ep69.html">ตอนที่ 69</a></li>
-<li><a href="toriko-ep68.html">ตอนที่ 68</a></li>
-<li><a href="toriko-ep67.html">ตอนที่ 67</a></li>
-<li><a href="toriko-ep66.html">ตอนที่ 66</a></li>
-<li><a href="toriko-ep65.html">ตอนที่ 65</a></li>
-<li><a href="toriko-ep64.html">ตอนที่ 64</a></li>
-<li><a href="toriko-ep63.html">ตอนที่ 63</a></li>
-<li><a href="toriko-ep62.html">ตอนที่ 62</a></li>
-<li><a href="toriko-ep61.html">ตอนที่ 61</a></li>
-<li><a href="toriko-ep60.html">ตอนที่ 60</a></li>
-<li><a href="toriko-ep59.html">ตอนที่ 59</a></li>
-<li><a href="toriko-ep58.html">ตอนที่ 58</a></li>
-<li><a href="toriko-ep57.html">ตอนที่ 57</a></li>
-<li><a href="toriko-ep56.html">ตอนที่ 56</a></li>
-<li><a href="toriko-ep55.html">ตอนที่ 55</a></li>
-<li><a href="toriko-ep54.html">ตอนที่ 54</a></li>
-<li><a href="toriko-ep53.html">ตอนที่ 53</a></li>
-<li><a href="toriko-ep52.html">ตอนที่ 52</a></li>
-<li><a href="toriko-ep51.html">ตอนที่ 51</a></li>
-<li><a href="toriko-ep50.html">ตอนที่ 50</a></li>
-<li><a href="toriko-ep49.html">ตอนที่ 49</a></li>
-<li><a href="toriko-ep48.html">ตอนที่ 48</a></li>
-<li><a href="toriko-ep47.html">ตอนที่ 47</a></li>
-<li><a href="toriko-ep46.html">ตอนที่ 46</a></li>
-<li><a href="toriko-ep45.html">ตอนที่ 45</a></li>
-<li><a href="toriko-ep44.html">ตอนที่ 44</a></li>
-<li><a href="toriko-ep43.html">ตอนที่ 43</a></li>
-<li><a href="toriko-ep42.html">ตอนที่ 42</a></li>
-<li><a href="toriko-ep41.html">ตอนที่ 41</a></li>
-<li><a href="toriko-ep40.html">ตอนที่ 40</a></li>
-<li><a href="toriko-ep39.html">ตอนที่ 39</a></li>
-<li><a href="toriko-ep38.html">ตอนที่ 38</a></li>
-<li><a href="toriko-ep37.html">ตอนที่ 37</a></li>
-<li><a href="toriko-ep36.html">ตอนที่ 36</a></li>
-<li><a href="toriko-ep35.html">ตอนที่ 35</a></li>
-<li><a href="toriko-ep34.html">ตอนที่ 34</a></li>
-<li><a href="toriko-ep33.html">ตอนที่ 33</a></li>
-<li><a href="toriko-ep32.html">ตอนที่ 32</a></li>
-<li><a href="toriko-ep31.html">ตอนที่ 31</a></li>
-<li><a href="toriko-ep30.html">ตอนที่ 30</a></li>
-<li><a href="toriko-ep29.html">ตอนที่ 29</a></li>
-<li><a href="toriko-ep28.html">ตอนที่ 28</a></li>
-<li><a href="toriko-ep27.html">ตอนที่ 27</a></li>
-<li><a href="toriko-ep26.html">ตอนที่ 26</a></li>
-<li><a href="toriko-ep25.html">ตอนที่ 25</a></li>
-<li><a href="toriko-ep24.html">ตอนที่ 24</a></li>
-<li><a href="toriko-ep23.html">ตอนที่ 23</a></li>
-<li><a href="toriko-ep22.html">ตอนที่ 22</a></li>
-<li><a href="toriko-ep21.html">ตอนที่ 21</a></li>
-<li><a href="toriko-ep20.html">ตอนที่ 20</a></li>
-<li><a href="toriko-ep19.html">ตอนที่ 19</a></li>
-<li><a href="toriko-ep18.html">ตอนที่ 18</a></li>
-<li><a href="toriko-ep17.html">ตอนที่ 17</a></li>
-<li><a href="toriko-ep16.html">ตอนที่ 16</a></li>
-<li><a href="toriko-ep15.html">ตอนที่ 15</a></li>
-<li><a href="toriko-ep14.html">ตอนที่ 14</a></li>
-<li><a href="toriko-ep13.html">ตอนที่ 13</a></li>
-<li><a href="toriko-ep12.html">ตอนที่ 12</a></li>
-<li><a href="toriko-ep11.html">ตอนที่ 11</a></li>
-<li><a href="toriko-ep10.html">ตอนที่ 10</a></li>
-<li><a href="toriko-ep9.html">ตอนที่ 9</a></li>
-<li><a href="toriko-ep8.html">ตอนที่ 8</a></li>
-<li><a href="toriko-ep7.html">ตอนที่ 7</a></li>
-<li><a href="toriko-ep6.html">ตอนที่ 6</a></li>
-<li><a href="toriko-ep5.html">ตอนที่ 5</a></li>
-<li><a href="toriko-ep4.html">ตอนที่ 4</a></li>
-<li><a href="toriko-ep3.html">ตอนที่ 3</a></li>
-<li><a href="toriko-ep2.html">ตอนที่ 2</a></li>
-<li><a href="toriko-ep1.html">ตอนที่ 1</a></li>
-    
-
-  </ul>
-</div>
+<main>
+  <h1>Series Love - ซีรี่ย์จีน ละครสั้นจีน ซีรี่ย์แนวตั้ง พากย์ไทย ซับไทย อัพเดทใหม่ทุกวัน</h1>
+  <div class="search-container">
+    <input id="searchInput" type="search" placeholder="ค้นหาอนิเมะ..." aria-label="ค้นหาอนิเมะ" />
+  </div>
+  <div class="anime-grid" id="animeGrid"></div>
+  <div class="no-results" id="noResults" style="display:none;">ไม่พบรายการอนิเมะที่ค้นหา</div>
+  <div class="pagination" id="paginationContainer">
+    <button id="prevBtn">ก่อนหน้า</button>
+    <span id="pageNumbers"></span>
+    <button id="nextBtn">ถัดไป</button>
+  </div>
+</main>
 
 <footer>
-  © 2025 ANIME BK — ดูอนิเมะออนไลน์ อนิเมะ BK พากย์ไทย ซับไทย ครบทุกแนว
+  © 2026 Series Love - ซีรี่ย์จีน ละครสั้นจีน ซีรี่ย์แนวตั้ง พากย์ไทย ซับไทย อัพเดทใหม่ทุกวัน.
 </footer>
 
+<script src="anime-data.js"></script>
 <script>
   const menuToggle = document.getElementById('menuToggle');
   const navMenu = document.getElementById('navMenu');
   menuToggle.addEventListener('click', () => navMenu.classList.toggle('active'));
-  menuToggle.addEventListener('keydown', (e) => {
-    if(e.key === 'Enter' || e.key === ' ') {
+  menuToggle.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
       navMenu.classList.toggle('active');
     }
   });
-</script>
 
-  <style>
-  /* ครอบเพื่อจัดกลาง */
-  #histats_wrapper {
-    width: 100%;
-    text-align: center;
-    margin-top: 30px; /* ปรับตำแหน่งแนวตั้งตามต้องการ */
+  const animeGrid = document.getElementById('animeGrid');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const searchInput = document.getElementById('searchInput');
+  const noResults = document.getElementById('noResults');
+  const pageNumbers = document.getElementById('pageNumbers');
+
+  const itemsPerPage = 20;
+  let currentPage = 1;
+  let filteredList = animeList;
+
+  function renderPage(page) {
+    animeGrid.innerHTML = '';
+    const start = (page - 1) * itemsPerPage;
+    const end = start + itemsPerPage;
+    const pageItems = filteredList.slice(start, end);
+
+    noResults.style.display = pageItems.length === 0 ? 'block' : 'none';
+
+    pageItems.forEach(anime => {
+      const card = document.createElement('div');
+      card.className = 'anime-card';
+      card.innerHTML = `
+        <a href="${anime.link}" rel="noopener noreferrer">
+          <img src="${anime.img}" alt="${anime.title}" />
+          <div class="anime-info">
+            <div class="anime-title">${anime.title}</div>
+            <div class="anime-ep">${anime.type}</div>
+          </div>
+        </a>
+      `;
+      animeGrid.appendChild(card);
+    });
+
+    prevBtn.disabled = (page === 1);
+    nextBtn.disabled = (page === Math.ceil(filteredList.length / itemsPerPage));
+
+    renderPageNumbers();
   }
 
-  #histatsC {
-    display: inline-block !important;
-    float: none !important;
+  function renderPageNumbers() {
+    pageNumbers.innerHTML = '';
+    const totalPages = Math.ceil(filteredList.length / itemsPerPage);
+    const maxMiddlePages = 8;
+
+    const createButton = (i) => {
+      const btn = document.createElement('button');
+      btn.textContent = i;
+      if (i === currentPage) {
+        btn.classList.add('active');
+        btn.disabled = true;
+      }
+      btn.addEventListener('click', () => {
+        currentPage = i;
+        renderPage(currentPage);
+        window.scrollTo(0, 0);
+      });
+      pageNumbers.appendChild(btn);
+    };
+
+    const createEllipsis = () => {
+      const dot = document.createElement('span');
+      dot.textContent = '...';
+      dot.style.padding = '0 6px';
+      pageNumbers.appendChild(dot);
+    };
+
+    if (totalPages <= 10) {
+      for (let i = 1; i <= totalPages; i++) createButton(i);
+    } else {
+      createButton(1);
+      let start = Math.max(2, currentPage - 3);
+      let end = Math.min(totalPages - 1, currentPage + 4);
+      if (end - start + 1 > maxMiddlePages) end = start + maxMiddlePages - 1;
+      if (start > 2) createEllipsis();
+      for (let i = start; i <= end; i++) createButton(i);
+      if (end < totalPages - 1) createEllipsis();
+      createButton(totalPages);
+    }
   }
-</style>
 
-<!-- Histats.com START -->
-<div id="histats_wrapper">
-  <div id="histats_counter"></div>
-</div>
+  prevBtn.addEventListener('click', () => {
+    if (currentPage > 1) {
+      currentPage--;
+      renderPage(currentPage);
+      window.scrollTo(0, 0);
+    }
+  });
 
-<script type="text/javascript">
-  var _Hasync = _Hasync || [];
-  _Hasync.push(['Histats.startgif', '1,4964489,4,10047,""']);
-  _Hasync.push(['Histats.fasi', '1']);
-  _Hasync.push(['Histats.track_hits', '']);
-  (function () {
-    var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
-    hs.src = ('//s10.histats.com/js15_gif_as.js');
-    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
-  })();
+  nextBtn.addEventListener('click', () => {
+    const totalPages = Math.ceil(filteredList.length / itemsPerPage);
+    if (currentPage < totalPages) {
+      currentPage++;
+      renderPage(currentPage);
+      window.scrollTo(0, 0);
+    }
+  });
+
+  searchInput.addEventListener('input', () => {
+    const query = searchInput.value.trim().toLowerCase();
+    currentPage = 1;
+    filteredList = query === ''
+      ? animeList
+      : animeList.filter(anime => anime.title.toLowerCase().includes(query));
+    renderPage(currentPage);
+  });
+
+  renderPage(currentPage);
 </script>
-
-<noscript>
-  <div id="histats_wrapper">
-    <a href="/" target="_blank">
-      <div id="histatsC">
-        <img border="0" src="//s4is.histats.com/stats/i/4964489.gif?4964489&103>
-      </div>
-    </a>
-  </div>
-</noscript>
-<!-- Histats.com END -->
-
 </body>
-</html
+</html>
