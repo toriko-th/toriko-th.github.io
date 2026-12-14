@@ -12,7 +12,7 @@ const animeList = [
         "title": "ตำนานนักบาสร่างใหญ่ พากย์ไทย",
         "img": "https://series-love.com/api/img/453f3d03599f0128897f.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Legend-of-the-Big-Man-Baller.html",
+        "link": "https://toriko-th.github.io/Big-Man-Basketball-Legend.html",
         "updated": "2026-12-14T14:47:07.751Z"
     },
 
@@ -20,7 +20,7 @@ const animeList = [
         "title": "หางแมวพาใจไปหาหนุ่มฮอต พากย์ไทย",
         "img": "https://series-love.com/api/img/b7ec8df6b252081016bb.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Cats-Tail-Led-Me-to-Him.html",
+        "link": "https://toriko-th.github.io/Cat-Tail-Link-to-the-Hockey-Star.html",
         "updated": "2026-12-14T14:47:07.751Z"
     },
 
@@ -28,7 +28,7 @@ const animeList = [
         "title": "เจ้าหญิงผู้ฝึกมังกร ทวงบัลลังก์ พากย์ไทย",
         "img": "https://series-love.com/api/img/2e8621aad3044a941ab9.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Dragon-Trainer-Princess-Reclaims-the-Throne-Dub.html",
+        "link": "https://toriko-th.github.io/Dragon-Tamer-Princess-Takes-Back-the-Throne-Dub.html",
         "updated": "2026-12-14T14:47:07.751Z"
     },
 
@@ -36,7 +36,7 @@ const animeList = [
         "title": "เกิดใหม่ทั้งที ขออยู่ทีมคู่แข่งเขา พากย์ไทย",
         "img": "https://series-love.com/api/img/64ea3c954ca85a636b4a.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Reborn-to-Join-His-Rival-Team.html",
+        "link": "https://toriko-th.github.io/Second-Life-on-the-Rival-Team.html",
         "updated": "2026-12-14T11:47:07.751Z"
     },
 
@@ -44,7 +44,7 @@ const animeList = [
         "title": "ถูกประมูลในกรงหมาต่อหน้าแฟนเก่ามาเฟีย พากย์ไทย",
         "img": "https://series-love.com/api/img/fd84d7f92896b59eca10.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Auctioned-in-a-Cage-Before-My-Mafia-Ex.html",
+        "link": "https://toriko-th.github.io/Caged-at-the-Mafia-Auction.html",
         "updated": "2026-12-14T11:47:07.751Z"
     },
 
@@ -52,7 +52,7 @@ const animeList = [
         "title": "ผมใช้รูปปลอมหลอกรักซีอีโอตัวจริง พากย์ไทย",
         "img": "https://series-love.com/api/img/d774e44a6f155edb0853.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/I-Catfished-the-Real-CEO.html",
+        "link": "https://toriko-th.github.io/Fake-Photo-Real-Feelings-CEO.html",
         "updated": "2026-12-14T10:47:07.751Z"
     },
 
@@ -60,7 +60,7 @@ const animeList = [
         "title": "เด็กฝึกเลเวล 3000 พากย์ไทย",
         "img": "https://series-love.com/api/img/03adda1f550538f602fc.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Level-3000-Trainee.html",
+        "link": "https://toriko-th.github.io/Trainee-Dean-Secretly-Level-3000.html",
         "updated": "2026-12-14T09:47:07.751Z"
     },
 
@@ -68,7 +68,7 @@ const animeList = [
         "title": "ตบลูกสาวฉัน เสียทั้งจักรวรรดิ พากย์ไทย",
         "img": "https://series-love.com/api/img/f01781ca6f67b38197d0.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Hit-My-Daughter-Lose-Your-Empire.html",
+        "link": "https://toriko-th.github.io/Mother-Takes-Down-the-Mistress-Empire.html",
         "updated": "2026-12-14T09:47:07.751Z"
     },
 
@@ -76,7 +76,7 @@ const animeList = [
         "title": "เจ้าขอทานกลายเป็นมหาเศรษฐี ซับไทย",
         "img": "https://series-love.com/api/img/6e36df3b5ae4a7278441.jpg",
         "type": "ซับไทย",
-        "link": "https://series-bk.github.io/The-Beggar-Turned-Billionaire.html",
+        "link": "https://toriko-th.github.io/Fake-Boyfriend-Secret-Tycoon.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -84,7 +84,7 @@ const animeList = [
         "title": "เจ้าบ่าวจนของฉันคือมหาเศรษฐี พากย์ Ai",
         "img": "https://series-love.com/api/img/a753b0c51ac173d27aeb.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/My-Poor-Groom-Is-a-Billionaire.html",
+        "link": "https://toriko-th.github.io/Substitute-Bride-and-the-Hidden-Tycoon.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -92,7 +92,7 @@ const animeList = [
         "title": "มือปืนอันดับหนึ่งบุกเมืองใหญ่ พากย์ไทย",
         "img": "https://series-love.com/api/img/1cf60f0cb58e2920a890.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Top-Gunslinger-Hits-the-Big-City.html",
+        "link": "https://toriko-th.github.io/Fastest-Gun-Comes-to-Town.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -100,7 +100,7 @@ const animeList = [
         "title": "พี่สาวมาเฟียทั้ง 109 คนของผม พากย์ไทย",
         "img": "https://series-love.com/api/img/0cc6707376e4081b482f.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/My-109-Mafia-Sisters.html",
+        "link": "https://toriko-th.github.io/109-Mafia-Sisters-Have-My-Back.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -108,7 +108,7 @@ const animeList = [
         "title": "เร็นไม่กลับไปหาเธออีกแล้ว พากย์ Ai",
         "img": "https://series-love.com/api/img/bc1a026f2432a9dd2b8e.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Ren-Is-Never-Coming-Back.html",
+        "link": "https://toriko-th.github.io/Ren-Walks-Away-for-Good.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -116,7 +116,7 @@ const animeList = [
         "title": "ภารกิจรักแม่ตัวร้าย พากย์ Ai",
         "img": "https://series-love.com/api/img/15ed01e88456906d6a63.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Villainess-Moms-Love-Mission.html",
+        "link": "https://toriko-th.github.io/Rewriting-the-Villain-Mom.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -124,7 +124,7 @@ const animeList = [
         "title": "เก็บปีศาจมาเลี้ยง โชคดีไม่หยุด พากย์ไทย",
         "img": "https://series-love.com/api/img/82f812933d1f512c1614.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Raising-a-Little-Demon-Brings-Endless-Luck.html",
+        "link": "https://toriko-th.github.io/Adopted-Demon-Child-Lucky-Charm.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -132,7 +132,7 @@ const animeList = [
         "title": "ราชินีเพลิงคืนบัลลังก์ พากย์ไทย",
         "img": "https://series-love.com/api/img/1821184a2682f1cb56b4.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Fire-Queen-Returns-to-the-Throne.html",
+        "link": "https://toriko-th.github.io/Cursed-Fire-Queen-Wears-a-New-Face.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -140,7 +140,7 @@ const animeList = [
         "title": "เขยข้ามภพขนเสบียง พากย์ Ai",
         "img": "https://series-love.com/api/img/64640ae4bfb7823d38bb.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Son-in-Law-Hauls-Supplies-Across-Time.html",
+        "link": "https://toriko-th.github.io/Dust-Bowl-Dad-Time-Travel-Supplies.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -148,7 +148,7 @@ const animeList = [
         "title": "เกมผีหลอน แต่ผีดันรักผม พากย์ไทย",
         "img": "https://series-love.com/api/img/511b69e0e175fd47d24d.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/Haunted-Game-the-Ghost-Loves-Me.html",
+        "link": "https://toriko-th.github.io/Horror-Game-Ghost-Has-a-Crush.html",
         "updated": "2026-12-13T06:17:07.751Z"
     },
 
@@ -156,7 +156,7 @@ const animeList = [
         "title": "ราชินีซอมบี้ข้างบ้าน พากย์ไทย",
         "img": "https://series-love.com/api/img/49352423a01382c3ed2a.jpg",
         "type": "พากย์ไทย",
-        "link": "https://series-bk.github.io/The-Zombie-Queen-Next-Door.html",
+        "link": "https://toriko-th.github.io/Undercover-Zombie-Queen.html",
         "updated": "2026-12-12T06:17:07.751Z"
     },
 
