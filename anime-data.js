@@ -1,5 +1,53 @@
 const animeList = [
 
+     {
+        "title": "พ่อจ๋า อย่าทิ้งหนูไว้ในกระเป๋า พากย์ไทย",
+        "img": "https://series-love.com/api/img/33959605f9df12aa6efa.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Daddy-Dont-Leave-Me-in-the-Suitcase.html",
+        "updated": "2026-12-15T13:07:43.987Z"
+    },
+
+     {
+        "title": "จ้างเธอมาปกป้อง แต่กลับยกหัวใจให้ พากย์ไทย",
+        "img": "https://series-love.com/api/img/605cd669f434630ba4ca.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Hired-to-Protect-Ended-Up-in-Love.html",
+        "updated": "2026-12-15T13:07:43.987Z"
+    },
+
+     {
+        "title": "เดลิเวอรีสามพันลี้ พากย์ไทย",
+        "img": "https://series-love.com/api/img/cbfa9309a11283e21804.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Delivery-System-on-the-Exile-Road.html",
+        "updated": "2026-12-15T12:07:43.987Z"
+    },
+
+     {
+        "title": "แม่นมต้องห้าม ของมหาเศรษฐี ซับไทย",
+        "img": "https://series-love.com/api/img/5a6e18b3fd98e0f6afa0.jpg",
+        "type": "ซับไทย",
+        "link": "https://toriko-th.github.io/The-Billionaires-Forbidden-Nanny.html",
+        "updated": "2026-12-15T12:07:43.987Z"
+    },
+
+     {
+        "title": "พรสุดท้ายทวงแค้นสามี พากย์ Ai",
+        "img": "https://series-love.com/api/img/ddf500c480384516f932.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/The-Genies-Last-Wish.html",
+        "updated": "2026-12-15T12:07:43.987Z"
+    },
+
+     {
+        "title": "บทเรียนรักส่วนตัว กับเจ้าพ่อมาเฟีย พากย์ไทย",
+        "img": "https://series-love.com/api/img/479809efb4abd8fb0749.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Snowed-In-with-the-Mafia-Boss.html",
+        "updated": "2026-12-15T10:07:43.987Z"
+    },
+
                  {
         "title": "หมอนวด ปากหวาน",
         "img": "https://series-love.com/api/img/a9f223c22f6c4c02c69a.png",
