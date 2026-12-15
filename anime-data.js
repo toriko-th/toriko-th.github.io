@@ -1,6 +1,14 @@
 const animeList = [
 
      {
+        "title": "ใครคือผัว ตัวจริงของฉัน",
+        "img": "https://series-love.com/api/img/3da19456543226bc3f4f.png",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Which-One-Is-My-Real-Husband.html",
+        "updated": "2026-12-15T17:16:45.930Z"
+    },
+
+     {
         "title": "พ่อจ๋า อย่าทิ้งหนูไว้ในกระเป๋า พากย์ไทย",
         "img": "https://series-love.com/api/img/33959605f9df12aa6efa.jpg",
         "type": "พากย์ไทย",
