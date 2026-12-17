@@ -1,6 +1,54 @@
 const animeList = [
 
      {
+        "title": "เซียนไพ่สะใภ้บ้านนา พากย์ไทย",
+        "img": "https://series-love.com/api/img/275db0ea8ac1d63a64be.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Country-Bride-Is-a-Gambling-Master.html",
+        "updated": "2026-12-16T17:24:25.794Z"
+    },
+
+     {
+        "title": "มือพิฆาตฟาดไม่ยั้ง พากย์ไทย",
+        "img": "https://series-love.com/api/img/e46af70da652a730a287.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Mafia-Brother-Goes-Back-to-High-School.html",
+        "updated": "2026-12-16T16:24:25.794Z"
+    },
+
+     {
+        "title": "ลดน้ำหนักรับร้อยล้าน พากย์ไทย",
+        "img": "https://series-love.com/api/img/a4524321f354f9a689bb.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Lose-Weight-Earn-a-Hundred-Million.html",
+        "updated": "2026-12-16T16:24:25.794Z"
+    },
+
+     {
+        "title": "จ้าวอสูรเทพ พากย์ไทย",
+        "img": "https://series-love.com/api/img/ae402b47258bef6013a5.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Beast-Tamer-Reborn-with-a-Growth-System.html",
+        "updated": "2026-12-16T15:24:25.794Z"
+    },
+
+     {
+        "title": "อสูรน้อยท้าสวรรค์ พากย์ไทย",
+        "img": "https://series-love.com/api/img/ca6cbe38bb3f92f62172.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Little-Demon-Mother-Defies-Heaven.html",
+        "updated": "2026-12-16T15:24:25.794Z"
+    },
+
+     {
+        "title": "แชทหลุดป่วนรักอัลฟ่า พากย์ไทย",
+        "img": "https://series-love.com/api/img/c3046a81278de87dee89.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Leaked-Chat-Alpha-Love-Chaos-Dub.html",
+        "updated": "2026-12-16T15:24:25.794Z"
+    },
+
+     {
         "title": "ใครคือผัว ตัวจริงของฉัน",
         "img": "https://series-love.com/api/img/3da19456543226bc3f4f.png",
         "type": "พากย์ไทย",
