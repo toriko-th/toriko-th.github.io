@@ -1,6 +1,142 @@
 const animeList = [
 
      {
+        "title": "ใบแดงพลิกชะตา สู่รักที่คู่ควร พากย์ Ai",
+        "img": "https://series-love.com/api/img/2af0f8a24e500df4c4dd.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Red-Lottery-Ticket-Turns-Her-Fate.html",
+        "updated": "2026-12-18T16:39:11.494Z"
+    },
+
+     {
+        "title": "โฮก! ลูกเสือนำโชคมาหาพ่อแล้ว พากย์ไทย",
+        "img": "https://series-love.com/api/img/85b18dbcd4ae37685cf2.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Roar-The-Lucky-Tiger-Cub-Finds-Daddy-Dub.html",
+        "updated": "2026-12-18T14:39:11.494Z"
+    },
+
+     {
+        "title": "เลี้ยงอาณาจักรจิ๋ว จนเป็นเศรษฐี พากย์ไทย",
+        "img": "https://series-love.com/api/img/59a1345a4ae4ac7e7675.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Tiny-Kingdom-in-the-Attic.html",
+        "updated": "2026-12-18T14:39:11.494Z"
+    },
+
+     {
+        "title": "ทายาทลับกลับมาเอาคืน พากย์ไทย",
+        "img": "https://series-love.com/api/img/8712128c55964e8fdca5.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Secret-Jewelry-Heiress-Strikes-Back.html",
+        "updated": "2026-12-18T14:39:11.494Z"
+    },
+
+     {
+        "title": "กลับมาเป็น แม่ผัวเพื่อนรัก พากย์ไทย",
+        "img": "https://series-love.com/api/img/64091c4473b89a28b025.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Back-as-My-Best-Friends-Mother-in-Law.html",
+        "updated": "2026-12-18T13:39:11.494Z"
+    },
+
+     {
+        "title": "การจุติของเด็กสลัม พากย์ไทย",
+        "img": "https://series-love.com/api/img/b7367211b3a51baffedf.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Golden-Wolf-from-the-Slums.html",
+        "updated": "2026-12-17T19:39:11.494Z"
+    },
+
+     {
+        "title": "หนูน้อยผู้สยบห้าราชาอสูร พากย์ไทย",
+        "img": "https://series-love.com/api/img/3443af2dc7e6b80b5b25.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Little-Girl-and-Her-Five-Beast-Kings.html",
+        "updated": "2026-12-17T19:39:11.494Z"
+    },
+
+     {
+        "title": "ฉันได้ยินคำโกหกของเธอ พากย์ไทย",
+        "img": "https://series-love.com/api/img/d5701f9d3f700fcb6c6a.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/They-Can-Hear-My-Thoughts-Now.html",
+        "updated": "2026-12-17T19:39:11.494Z"
+    },
+
+     {
+        "title": "สายไปแล้ว ฉันคือคู่ชะตาของอัลฟ่า พากย์ไทย",
+        "img": "https://series-love.com/api/img/5a6c03759760cfafae1e.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Too-Late-Im-the-Alphas-Fated-Mate.html",
+        "updated": "2026-12-17T19:39:11.494Z"
+    },
+
+     {
+        "title": "ยกตำแหน่งให้ชู้ แต่ฉันคือผู้ถือหุ้นใหญ่ พากย์ไทย",
+        "img": "https://series-love.com/api/img/93ef81d61911ad93e14a.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/She-Owns-51-Percent.html",
+        "updated": "2026-12-17T19:39:11.494Z"
+    },
+
+     {
+        "title": "แค้นรักคนเคยปั้น พากย์ไทย",
+        "img": "https://series-love.com/api/img/f9431eea9c094e76f7f9.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/The-Songwriter-Steps-into-the-Spotlight.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "ผู้ควบคุมผีระดับ S พากย์ไทย",
+        "img": "https://series-love.com/api/img/b4d2dece44d88dda6053.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/S-Rank-Ghost-Master-System.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "เจ้าแม่ท้ายห้องเรียน พากย์ไทย",
+        "img": "https://series-love.com/api/img/369a80ed29ec2632afba.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Gang-Boss-Reborn-as-the-Back-Row-Girl.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "สุดยอดนักประมูล พากย์ไทย",
+        "img": "https://series-love.com/api/img/b371e8b9e1269960a5bc.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/The-Blind-Heir-Opens-an-Auction-House.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "วาสนาพารัก พากย์ไทย",
+        "img": "https://series-love.com/api/img/a9c6fe895edb06fe8b9c.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/Small-Town-Girl-Aims-for-High-Society.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "ปราบพยศสามอสูรขาโหด ภาค 2 ซับไทย",
+        "img": "https://series-love.com/api/img/d4bf8ae6051b2bf54de8.jpg",
+        "type": "ซับไทย",
+        "link": "https://toriko-th.github.io/Taming-the-Three-Fierce-Beasts-Part-2.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
+        "title": "หนึ่งดอลลาร์ซื้อทั้งโลก พากย์ไทย",
+        "img": "https://series-love.com/api/img/d41cf81c79219f781f07.jpg",
+        "type": "พากย์ไทย",
+        "link": "https://toriko-th.github.io/One-Dollar-Buys-the-World.html",
+        "updated": "2026-12-17T07:09:11.494Z"
+    },
+
+     {
         "title": "เซียนไพ่สะใภ้บ้านนา พากย์ไทย",
         "img": "https://series-love.com/api/img/275db0ea8ac1d63a64be.jpg",
         "type": "พากย์ไทย",
